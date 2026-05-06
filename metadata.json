@@ -1,0 +1,6 @@
+{
+  "name": "Iris Classifier Pro",
+  "description": "A professional machine learning application that predicts Iris flower species using scikit-learn and FastAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
